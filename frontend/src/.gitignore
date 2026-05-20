@@ -1,0 +1,19 @@
+# Python Ortam ve Sanal Klasörler
+.venv/
+venv/
+backend/venv/
+backend/.venv/
+
+# Python Ön Bellek Dosyaları (Gereksiz ağırlık yapan dosyalar)
+__pycache__/
+*.pyc
+*/__pycache__/
+
+# Node.js / React (Frontend klasöründeki ağır dosyalar)
+node_modules/
+frontend/node_modules/
+npm-debug.log
+
+# Çevresel Değişkenler (Gizli Şifreler vs.)
+.env
+*.env
